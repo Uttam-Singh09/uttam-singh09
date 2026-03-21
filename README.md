@@ -51,8 +51,6 @@
 
 **🔥 Backend & Core Languages**<br/>
 <img src="https://skillicons.dev/icons?i=java,js&perline=10" alt="Backend and Languages" /><br/>
-<img src="https://img.shields.io/badge/Jakarta_EE-005C84?style=for-the-badge&logo=jakartaee&logoColor=white" alt="Jakarta EE" />
-<img src="https://img.shields.io/badge/XML-00609C?style=for-the-badge&logo=w3c&logoColor=white" alt="XML" /><br/><br/>
 
 **🎨 Frontend & Design**<br/>
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react&perline=10" alt="Frontend" /><br/>
@@ -62,8 +60,7 @@
 <img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=10" alt="Databases" /><br/><br/>
 
 **🧰 Tools, AI & Version Control**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,idea,maven,postman&perline=10" alt="Tools" /><br/>
-<img src="https://img.shields.io/badge/Generative_AI-21A366?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,idea&perline=10" alt="Tools" /><br/>
 
 </div>
 
