@@ -1,15 +1,103 @@
-# 💫 About Me:
-I’m currently working on<br>Full-stack web development projects using React and Spring Boot.<br><br>I’m looking to collaborate on<br>Web development and beginner-friendly open-source projects.<br><br> I’m looking for help with<br>Backend optimization and system design basics.<br><br> I’m currently learning<br>Advanced JavaScript, React, and Spring Boot.<br><br> Ask me about<br>HTML, CSS, JavaScript, React, Java, and REST APIs.<br><br> Fun fact<br>I love turning ideas into working web applications 🚀
+<!-- Header Section -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20%F0%9F%91%8B,%20I'm%20Tapesh%20Chavle&fontSize=45&fontAlignY=38&desc=Full%20Stack%20Java%20Spring%20Boot%20Developer&descAlignY=55&descAlign=50" alt="Header" />
+</div>
 
+<h1 align="center">
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Full+Stack+Java+Developer;Passionate+Backend+Engineer;Data+Structure+%26+Algorithms+Enthusiast" alt="Typing SVG" />
+</h1>
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=uttam-singh09&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=uttam-singh09&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=uttam-singh09&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
+  <a href="https://github.com/tapeshchavle">
+    <img src="https://komarev.com/ghpvc/?username=tapeshchavle&label=Profile%20Views&color=0e75b6&style=for-the-badge&logo=github" alt="Profile Views" />
+  </a>
+</div>
 
----
-[![](https://visitcount.itsvg.in/api?id=uttam-singh09&icon=0&color=0)](https://visitcount.itsvg.in)
+<br/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Social Media Links -->
+<div align="center">
+  <h3>Let's Connect 👋</h3>
+  <a href="https://www.linkedin.com/in/tapesh-chavle-48656b23a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:tapeshchawle@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://leetcode.com/tapeshchavle">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+  </a>
+  <a href="https://auth.geeksforgeeks.org/user/tapeshc7nep">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
+  </a>
+</div>
+
+<br/>
+
+<!-- About Me Section -->
+### 👨‍💻 About Me
+
+- 🌱 I’m currently working on **MicroService Architecture Based Projects**
+- 💡 I'm deeply passionate about **Java, Spring Boot, and robust Backend Development**
+- 🧠 Love solving complex challenges using **Data Structures and Algorithms**
+- 🚀 Expanding my knowledge and adapting to new technologies
+- ⚡ **Fun fact**: I love optimizing code and building highly scalable backend systems
+
+<br/>
+
+<!-- Skills and Tools Section -->
+### 🛠️ Languages and Tools
+
+<div align="center">
+
+**🔥 Backend & Core Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,spring,c,cpp,py,js,ts&perline=10" alt="Backend and Languages" /><br/>
+<img src="https://img.shields.io/badge/Jakarta_EE-005C84?style=for-the-badge&logo=jakartaee&logoColor=white" alt="Jakarta EE" />
+<img src="https://img.shields.io/badge/XML-00609C?style=for-the-badge&logo=w3c&logoColor=white" alt="XML" /><br/><br/>
+
+**🎨 Frontend & Design**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react&perline=10" alt="Frontend" /><br/>
+<img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn UI" /><br/><br/>
+
+**🛢️ Databases**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&perline=10" alt="Databases" /><br/><br/>
+
+**☁️ Cloud & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure&perline=10" alt="Cloud and DevOps" /><br/>
+<img src="https://img.shields.io/badge/Amazon_ECR-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" alt="Amazon ECR" />
+<img src="https://img.shields.io/badge/Amazon_S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white" alt="Amazon S3" /><br/><br/>
+
+**🧰 Tools, AI & Version Control**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,idea,maven,postman&perline=10" alt="Tools" /><br/>
+<img src="https://img.shields.io/badge/Generative_AI-21A366?style=for-the-badge&logo=openai&logoColor=white" alt="Generative AI" /><br/><br/>
+
+</div>
+
+<br/>
+
+<!-- GitHub Stats Section -->
+### 📊 GitHub Activity & Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tapeshchavle&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tapeshchavle&theme=tokyonight&hide_border=true" alt="GitHub Streak" width="48%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=tapeshchavle&show_icons=true&theme=tokyonight&hide_border=true&layout=compact" alt="Top Languages" width="60%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tapeshchavle&theme=tokyo-night&hide_border=true&bg_color=1a1b27" alt="Activity Graph" width="98%" />
+</div>
+
+<br/>
+
+<!-- Footer Section -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" alt="Footer" />
+</div>
