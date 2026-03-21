@@ -18,18 +18,16 @@
 <!-- Social Media Links -->
 <div align="center">
   <h3>Let's Connect 👋</h3>
-  <a href="https://www.linkedin.com/in/tapesh-chavle-48656b23a/">
+  <a href="https://www.linkedin.com/in/uttam-kumar26/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:tapeshchawle@gmail.com">
+  <a href="mailto:uksingh.aps@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://leetcode.com/tapeshchavle">
+  <a href="https://leetcode.com/u/Uttam_kumar_07/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
   </a>
-  <a href="https://auth.geeksforgeeks.org/user/tapeshc7nep">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
-  </a>
+  
 </div>
 
 <br/>
@@ -37,11 +35,12 @@
 <!-- About Me Section -->
 ### 👨‍💻 About Me
 
-- 🌱 I’m currently working on **MicroService Architecture Based Projects**
-- 💡 I'm deeply passionate about **Java, Spring Boot, and robust Backend Development**
-- 🧠 Love solving complex challenges using **Data Structures and Algorithms**
-- 🚀 Expanding my knowledge and adapting to new technologies
-- ⚡ **Fun fact**: I love optimizing code and building highly scalable backend systems
+- 🌱 I’m currently working on Frontend & Full-Stack Projects using React.js
+- 💡 I'm passionate about HTML, CSS, JavaScript, and building responsive user interfaces
+- 🧠 I enjoy solving problems using Java and Data Structures & Algorithms
+- ⚙️ Skilled in React.js, Bootstrap, SQL, and MongoDB for developing dynamic web applications
+- 🚀 Continuously learning and exploring modern web technologies and backend integration
+- ⚡ Fun fact: I love creating clean UI designs and optimizing web performance
 
 <br/>
 
