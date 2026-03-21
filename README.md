@@ -1,6 +1,6 @@
 <!-- Header Section -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20%F0%9F%91%8B,%20I'm%20Tapesh%20Chavle&fontSize=45&fontAlignY=38&desc=Full%20Stack%20Java%20Spring%20Boot%20Developer&descAlignY=55&descAlign=50" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20%F0%9F%91%8B,%20I'm%20Uttam%20Kumar&fontSize=45&fontAlignY=38&desc=Full%20Stack%20Java%20Developer&descAlignY=55&descAlign=50" alt="Header" />
 </div>
 
 <h1 align="center">
@@ -8,8 +8,8 @@
 </h1>
 
 <div align="center">
-  <a href="https://github.com/tapeshchavle">
-    <img src="https://komarev.com/ghpvc/?username=tapeshchavle&label=Profile%20Views&color=0e75b6&style=for-the-badge&logo=github" alt="Profile Views" />
+  <a href="https://github.com/Uttam-Singh09">
+    <img src="https://komarev.com/ghpvc/?username=Uttam-Singh&label=Profile%20Views&color=0e75b6&style=for-the-badge&logo=github" alt="Profile Views" />
   </a>
 </div>
 
