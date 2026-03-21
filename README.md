@@ -1,10 +1,10 @@
 <!-- Header Section -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20%F0%9F%91%8B,%20I'm%20Uttam%20Kumar&fontSize=45&fontAlignY=38&desc=Full%20Stack%20Java%20Developer&descAlignY=55&descAlign=50" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Hi%20%F0%9F%91%8B,%20I'm%20Uttam%20Kumar&fontSize=45&fontAlignY=38&desc=Java%20Developer&descAlignY=55&descAlign=50" alt="Header" />
 </div>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Full+Stack+Java+Developer;Passionate+Backend+Engineer;Data+Structure+%26+Algorithms+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Java+Developer;Passionate+Backend+Engineer;Data+Structure+%26+Algorithms+Enthusiast" alt="Typing SVG" />
 </h1>
 
 <div align="center">
